@@ -1,0 +1,325 @@
+{
+    "Services": [
+        {
+            "ReferenceId": 0,
+            "Name": "CommunicationAgent",
+            "Names": [
+                "CommunicationAgent"
+            ],
+            "Type": "remote",
+            "State": "passive",
+            "StartTime": "2026-09-12T23:11:34-05:00",
+            "EndTime": "2026-09-12T23:12:32-05:00",
+            "Edges": [],
+            "SummaryStatistics": {
+                "OkCount": 2,
+                "ErrorStatistics": {
+                    "ThrottleCount": 0,
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "FaultStatistics": {
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "TotalCount": 2,
+                "TotalResponseTime": 18.811
+            },
+            "DurationHistogram": [
+                {
+                    "Value": 9.326,
+                    "Count": 1
+                },
+                {
+                    "Value": 9.485,
+                    "Count": 1
+                }
+            ],
+            "ResponseTimeHistogram": [
+                {
+                    "Value": 9.326,
+                    "Count": 1
+                },
+                {
+                    "Value": 9.485,
+                    "Count": 1
+                }
+            ]
+        },
+        {
+            "ReferenceId": 1,
+            "Name": "InventoryAgent",
+            "Names": [
+                "InventoryAgent"
+            ],
+            "Type": "remote",
+            "State": "passive",
+            "StartTime": "2026-09-12T23:11:34-05:00",
+            "EndTime": "2026-09-12T23:12:32-05:00",
+            "Edges": [],
+            "SummaryStatistics": {
+                "OkCount": 2,
+                "ErrorStatistics": {
+                    "ThrottleCount": 0,
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "FaultStatistics": {
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "TotalCount": 2,
+                "TotalResponseTime": 13.178
+            },
+            "DurationHistogram": [
+                {
+                    "Value": 6.11,
+                    "Count": 1
+                },
+                {
+                    "Value": 7.069,
+                    "Count": 1
+                }
+            ],
+            "ResponseTimeHistogram": [
+                {
+                    "Value": 6.11,
+                    "Count": 1
+                },
+                {
+                    "Value": 7.069,
+                    "Count": 1
+                }
+            ]
+        },
+        {
+            "ReferenceId": 2,
+            "Name": "OrchestratorAgent",
+            "Names": [
+                "OrchestratorAgent"
+            ],
+            "Root": true,
+            "State": "active",
+            "StartTime": "2026-09-12T23:11:34-05:00",
+            "EndTime": "2026-09-12T23:12:32-05:00",
+            "Edges": [
+                {
+                    "ReferenceId": 4,
+                    "StartTime": "2026-09-12T23:11:34-05:00",
+                    "EndTime": "2026-09-12T23:12:32-05:00",
+                    "SummaryStatistics": {
+                        "OkCount": 2,
+                        "ErrorStatistics": {
+                            "ThrottleCount": 0,
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "FaultStatistics": {
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "TotalCount": 2,
+                        "TotalResponseTime": 17.134
+                    },
+                    "ResponseTimeHistogram": [
+                        {
+                            "Value": 7.36,
+                            "Count": 1
+                        },
+                        {
+                            "Value": 9.774,
+                            "Count": 1
+                        }
+                    ],
+                    "Aliases": []
+                },
+                {
+                    "ReferenceId": 1,
+                    "StartTime": "2026-09-12T23:11:34-05:00",
+                    "EndTime": "2026-09-12T23:12:32-05:00",
+                    "SummaryStatistics": {
+                        "OkCount": 2,
+                        "ErrorStatistics": {
+                            "ThrottleCount": 0,
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "FaultStatistics": {
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "TotalCount": 2,
+                        "TotalResponseTime": 13.178
+                    },
+                    "ResponseTimeHistogram": [
+                        {
+                            "Value": 6.11,
+                            "Count": 1
+                        },
+                        {
+                            "Value": 7.069,
+                            "Count": 1
+                        }
+                    ],
+                    "Aliases": []
+                },
+                {
+                    "ReferenceId": 0,
+                    "StartTime": "2026-09-12T23:11:34-05:00",
+                    "EndTime": "2026-09-12T23:12:32-05:00",
+                    "SummaryStatistics": {
+                        "OkCount": 2,
+                        "ErrorStatistics": {
+                            "ThrottleCount": 0,
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "FaultStatistics": {
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "TotalCount": 2,
+                        "TotalResponseTime": 18.811
+                    },
+                    "ResponseTimeHistogram": [
+                        {
+                            "Value": 9.326,
+                            "Count": 1
+                        },
+                        {
+                            "Value": 9.485,
+                            "Count": 1
+                        }
+                    ],
+                    "Aliases": []
+                }
+            ],
+            "SummaryStatistics": {
+                "OkCount": 2,
+                "ErrorStatistics": {
+                    "ThrottleCount": 0,
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "FaultStatistics": {
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "TotalCount": 2,
+                "TotalResponseTime": 65.607
+            },
+            "DurationHistogram": [
+                {
+                    "Value": 34.239,
+                    "Count": 1
+                },
+                {
+                    "Value": 31.368,
+                    "Count": 1
+                }
+            ],
+            "ResponseTimeHistogram": [
+                {
+                    "Value": 34.239,
+                    "Count": 1
+                },
+                {
+                    "Value": 31.368,
+                    "Count": 1
+                }
+            ]
+        },
+        {
+            "ReferenceId": 3,
+            "Name": "OrchestratorAgent",
+            "Names": [
+                "OrchestratorAgent"
+            ],
+            "Type": "client",
+            "State": "unknown",
+            "StartTime": "2026-09-12T23:11:34-05:00",
+            "EndTime": "2026-09-12T23:12:32-05:00",
+            "Edges": [
+                {
+                    "ReferenceId": 2,
+                    "StartTime": "2026-09-12T23:11:34-05:00",
+                    "EndTime": "2026-09-12T23:12:32-05:00",
+                    "SummaryStatistics": {
+                        "OkCount": 2,
+                        "ErrorStatistics": {
+                            "ThrottleCount": 0,
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "FaultStatistics": {
+                            "OtherCount": 0,
+                            "TotalCount": 0
+                        },
+                        "TotalCount": 2,
+                        "TotalResponseTime": 65.607
+                    },
+                    "ResponseTimeHistogram": [
+                        {
+                            "Value": 34.239,
+                            "Count": 1
+                        },
+                        {
+                            "Value": 31.368,
+                            "Count": 1
+                        }
+                    ],
+                    "Aliases": []
+                }
+            ]
+        },
+        {
+            "ReferenceId": 4,
+            "Name": "RefundAgent",
+            "Names": [
+                "RefundAgent"
+            ],
+            "Type": "remote",
+            "State": "passive",
+            "StartTime": "2026-09-12T23:11:34-05:00",
+            "EndTime": "2026-09-12T23:12:32-05:00",
+            "Edges": [],
+            "SummaryStatistics": {
+                "OkCount": 2,
+                "ErrorStatistics": {
+                    "ThrottleCount": 0,
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "FaultStatistics": {
+                    "OtherCount": 0,
+                    "TotalCount": 0
+                },
+                "TotalCount": 2,
+                "TotalResponseTime": 17.134
+            },
+            "DurationHistogram": [
+                {
+                    "Value": 7.36,
+                    "Count": 1
+                },
+                {
+                    "Value": 9.774,
+                    "Count": 1
+                }
+            ],
+            "ResponseTimeHistogram": [
+                {
+                    "Value": 7.36,
+                    "Count": 1
+                },
+                {
+                    "Value": 9.774,
+                    "Count": 1
+                }
+            ]
+        }
+    ],
+    "StartTime": "2026-09-12T23:11:34-05:00",
+    "EndTime": "2026-09-12T23:12:31-05:00",
+    "ContainsOldGroupVersions": false
+}

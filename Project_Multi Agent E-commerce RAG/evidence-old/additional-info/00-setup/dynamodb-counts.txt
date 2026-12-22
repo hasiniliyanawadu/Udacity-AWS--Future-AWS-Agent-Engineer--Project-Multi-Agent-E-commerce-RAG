@@ -1,0 +1,13 @@
+=== customers table scan count ===
+{
+    "Count": 4,
+    "ScannedCount": 4,
+    "ConsumedCapacity": null
+}
+
+=== orders table scan count ===
+{
+    "Count": 15,
+    "ScannedCount": 15,
+    "ConsumedCapacity": null
+}

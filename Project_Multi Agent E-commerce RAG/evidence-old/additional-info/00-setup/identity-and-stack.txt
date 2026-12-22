@@ -1,0 +1,48 @@
+=== aws sts get-caller-identity ===
+{
+    "UserId": "AIDASXC2SEYZTWUABKT6V",
+    "Account": "187021010483",
+    "Arn": "arn:aws:iam::187021010483:user/udacity-agentcore-dev"
+}
+
+=== aws cloudformation describe-stacks --stack-name udacity-agentcore ===
+{
+    "Status": "CREATE_COMPLETE",
+    "Outputs": [
+        {
+            "OutputKey": "AgentLogGroupName",
+            "OutputValue": "/aws/bedrock/agentcore/udacity-agentcore",
+            "ExportName": "udacity-agentcore-AgentLogGroup"
+        },
+        {
+            "OutputKey": "PolicyDocumentsBucketName",
+            "OutputValue": "udacity-agentcore-policy-docs-187021010483-3153d8d0",
+            "ExportName": "udacity-agentcore-PolicyBucket"
+        },
+        {
+            "OutputKey": "VectorStoreBucketName",
+            "OutputValue": "udacity-agentcore-vectors-187021010483-3153d8d0",
+            "ExportName": "udacity-agentcore-VectorBucket"
+        },
+        {
+            "OutputKey": "OrdersTableName",
+            "OutputValue": "udacity-agentcore-orders",
+            "ExportName": "udacity-agentcore-OrdersTable"
+        },
+        {
+            "OutputKey": "CustomersTableName",
+            "OutputValue": "udacity-agentcore-customers",
+            "ExportName": "udacity-agentcore-CustomersTable"
+        },
+        {
+            "OutputKey": "WorkflowStateTableName",
+            "OutputValue": "udacity-agentcore-workflow-state",
+            "ExportName": "udacity-agentcore-WorkflowStateTable"
+        },
+        {
+            "OutputKey": "AgentCoreRoleArn",
+            "OutputValue": "arn:aws:iam::187021010483:role/udacity-agentcore-agentcore-role",
+            "ExportName": "udacity-agentcore-AgentCoreRoleArn"
+        }
+    ]
+}
